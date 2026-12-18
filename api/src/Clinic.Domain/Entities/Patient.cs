@@ -6,13 +6,13 @@ namespace Clinic.Domain.Entities
 {
     public class Patient
     {
-        private long PatientId { get; set; }
+        public long PatientId { get; private set; }
 
-        private string PatientName { get; set; }
+        public string PatientName { get; private set; }
 
-        private string MobileNumber { get; set; }
+        public string MobileNumber { get; private set; }
 
-        private string Email { get; set; }
+        public string Email { get; private set; }
 
         private Patient() { } // for EF
 

@@ -7,15 +7,15 @@ namespace Clinic.Domain.Entities
 {
     public class BookingSlot
     {
-        private long BookingSlotId { get; set; }
+        public long BookingSlotId { get; private set; }
 
-        private DateTime StartTime { get; set; }
+        public DateTime StartTime { get; private set; }
 
-        private string DoctorId { get; set; }
+        public string DoctorId { get; private set; }
 
-        private DateTime EndTime { get; set; }
+        public DateTime EndTime { get; private set; }
 
-        private BookingSlotStatus Status { get; set; }
+        public BookingSlotStatus Status { get; private set; }
 
         private BookingSlot() { }
 
