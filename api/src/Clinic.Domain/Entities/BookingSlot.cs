@@ -11,7 +11,7 @@ namespace Clinic.Domain.Entities
 
         public DateTime StartTime { get; private set; }
 
-        public string DoctorId { get; private set; }
+        public long DoctorId { get; private set; }
 
         public DateTime EndTime { get; private set; }
 
@@ -19,7 +19,7 @@ namespace Clinic.Domain.Entities
 
         private BookingSlot() { }
 
-        private BookingSlot(DateTime startTime, DateTime endTime, string doctorId)
+        private BookingSlot(DateTime startTime, DateTime endTime, long doctorId)
         {
             StartTime = startTime;
             EndTime = endTime;
