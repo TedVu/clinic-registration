@@ -24,9 +24,10 @@ namespace Clinic.Domain.Entities
             StartTime = startTime;
             EndTime = endTime;
             DoctorId = doctorId;
+            Status = BookingSlotStatus.BOOKED;
         }
 
-        public static BookingSlot Create(DateTime startTime, DateTime endTime, string doctorId)
+        public static BookingSlot Create(DateTime startTime, DateTime endTime, long doctorId)
         {
             return new BookingSlot(startTime, endTime, doctorId);
         }
