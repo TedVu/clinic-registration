@@ -9,7 +9,7 @@ namespace Clinic.Infrastructure
     {
         public static IServiceCollection AddInfrastructure(this IServiceCollection services, IConfiguration config)
         {
-            services.AddDbContext<ClinicDbContext>(options => options.UseNpgsql(config.GetConnectionString("Clinic") ?? throw new InvalidOperationException("Connection string 'Clinic' is missing"));
+            services.AddDbContext<ClinicDbContext>(options => options.UseNpgsql(config.GetConnectionString("Clinic") ?? throw new InvalidOperationException("Connection string 'Clinic' is missing")));
             services.AddScoped<IClinicDbContext, ClinicDbContext>();
             return services;
         }
