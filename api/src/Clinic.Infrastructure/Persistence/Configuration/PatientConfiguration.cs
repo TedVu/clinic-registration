@@ -14,10 +14,10 @@ namespace Clinic.Infrastructure.Persistence.Configuration
             builder.Property(p => p.MobileNumber).IsRequired().HasMaxLength(20);
             builder.Property(p => p.Email).IsRequired().HasMaxLength(254);
             builder.Property(p => p.DateOfBirth).IsRequired();
-            builder.Property(p => p.NationalID).IsRequired();
+            builder.Property(p => p.NationalID).IsRequired().HasMaxLength(20);
             builder.HasIndex(p => p.MobileNumber);
             builder.HasIndex(p => p.PatientName);
-            builder.HasIndex(p => p.NationalID);
+            builder.HasIndex(p => p.NationalID).IsUnique();
         }
     }
 }
