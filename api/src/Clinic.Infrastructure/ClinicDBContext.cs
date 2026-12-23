@@ -4,12 +4,12 @@ using Microsoft.EntityFrameworkCore;
 
 namespace Clinic.Infrastructure;
 
-public class ClinicDBContext : DbContext, IClinicDBContext
+public class ClinicDbContext(DbContextOptions<ClinicDbContext> options) : DbContext(options), IClinicDbContext
 {
-    public DbSet<Patient> Patients => Set<Domain.Entities.Patient>();
+    public DbSet<Patient> Patients => Set<Patient>();
 
-    public async Task<int> SaveChangesAsync(CancellationToken cancellationToken)
+    protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
-        return await base.SaveChangesAsync();
+        modelBuilder.ApplyConfigurationsFromAssembly(typeof(ClinicDbContext).Assembly);
     }
 }

@@ -2,7 +2,7 @@
 
 namespace Clinic.Application.Interfaces
 {
-    public interface IClinicDBContext
+    public interface IClinicDbContext
     {
         DbSet<Domain.Entities.Patient> Patients { get; }
 
