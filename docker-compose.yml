@@ -9,7 +9,7 @@ services:
       POSTGRES_PASSWORD: clinic_dev_password   # local dev only
       POSTGRES_DB: clinic                      # created on first start
     ports:
-      - "5432:5432"                            # host:container
+      - "5433:5432"                            # host:container
     volumes:
       - pgdata:/var/lib/postgresql
     healthcheck:
